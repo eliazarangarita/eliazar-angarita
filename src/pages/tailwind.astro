@@ -1,0 +1,47 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CajaCodigo from '../components/CajaCodigo.astro';
+---
+
+<BaseLayout title="Tailwind CSS">
+  <div class="my-8">
+    <h1 class="text-3xl sm:text-4xl font-black text-white mb-2">🎨 Sección 3: Guía rápida de Tailwind CSS</h1>
+    <p class="text-slate-400 text-sm sm:text-base mb-6">
+      Tailwind CSS te permite diseñar directo en tu HTML agregando clases listas. Olvídate de escribir archivos CSS gigantescos desde cero.
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+      <div class="bg-slate-800/50 p-5 rounded-xl border border-slate-700/50">
+        <h3 class="font-bold text-teal-400 mb-2">🎨 Colores y Fondos</h3>
+        <ul class="text-xs text-slate-300 space-y-1 list-disc list-inside">
+          <li><code class="text-emerald-300">bg-slate-900</code>: Fondo oscuro general</li>
+          <li><code class="text-teal-400">text-teal-400</code>: Texto color turquesa</li>
+          <li><code class="text-white">text-white</code>: Texto color blanco</li>
+        </ul>
+      </div>
+
+      <div class="bg-slate-800/50 p-5 rounded-xl border border-slate-700/50">
+        <h3 class="font-bold text-teal-400 mb-2">📐 Espaciados (Layout)</h3>
+        <ul class="text-xs text-slate-300 space-y-1 list-disc list-inside">
+          <li><code class="text-emerald-300">p-5</code>: Padding (espacio interno)</li>
+          <li><code class="text-emerald-300">my-8</code>: Margin vertical (arriba y abajo)</li>
+          <li><code class="text-emerald-300">rounded-xl</code>: Bordes redondeados estéticos</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="bg-slate-800/50 p-6 rounded-xl border border-slate-700/50">
+      <h2 class="text-xl font-bold text-teal-400 mb-2">¿Cómo hacer que algo cambie en celulares?</h2>
+      <p class="text-slate-300 text-sm mb-4">
+        ¡Usa los prefijos! Por defecto, la clase que pongas aplica a celulares. Si quieres que cambie en computadoras, antepones <code class="text-teal-400 font-mono">sm:</code> o <code class="text-teal-400 font-mono">md:</code>.
+      </p>
+      
+      <p class="text-xs text-slate-400 mb-2">Ejemplo: Un texto que se centra en el celular pero se alinea a la izquierda en PC:</p>
+      <CajaCodigo comando="<div class='text-center sm:text-left'> ... </div>" />
+    </div>
+
+    <div class="mt-8">
+      <a href="/" class="text-sm font-bold text-teal-400 hover:underline">← Volver al inicio</a>
+    </div>
+  </div>
+</BaseLayout>

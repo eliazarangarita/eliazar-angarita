@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CajaCodigo from '../components/CajaCodigo.astro';
+---
+
+<BaseLayout title="Componentes">
+  <div class="my-8">
+    <h1 class="text-3xl sm:text-4xl font-black text-white mb-2">🧩 Sección 2: Componentes en Astro</h1>
+    <p class="text-slate-400 text-sm sm:text-base mb-6">
+      Los componentes son bloques de código reutilizables (como el Header, el Footer o tus cajas de código). Sirven para no repetir código y mantener tu proyecto ordenado.
+    </p>
+
+    <div class="space-y-6">
+      <div class="bg-slate-800/50 p-6 rounded-xl border border-slate-700/50">
+        <h2 class="text-xl font-bold text-teal-400 mb-2">¿Cómo se crea un componente?</h2>
+        <p class="text-slate-300 text-sm mb-4">
+          Creas un archivo con extensión <code class="text-emerald-300 font-mono bg-slate-950 px-1.5 py-0.5 rounded">.astro</code> dentro de la carpeta <code class="text-emerald-300 font-mono bg-slate-950 px-1.5 py-0.5 rounded">src/components/</code>. Todo lo que pongas dentro se podrá reutilizar en otras páginas.
+        </p>
+      </div>
+
+      <div class="bg-slate-800/50 p-6 rounded-xl border border-slate-700/50">
+        <h2 class="text-xl font-bold text-teal-400 mb-2">¿Cómo se importa y usa?</h2>
+        <p class="text-slate-300 text-sm">
+          Para usar un componente en tu página de Astro, primero lo importas entre las tres líneas de guiones (<code class="text-slate-400">---</code>) en la parte superior y luego lo usas como una etiqueta HTML personalizada:
+        </p>
+        
+        <!-- Aquí usamos tu componente reutilizable de código -->
+        <CajaCodigo comando="import MiComponente from '../components/MiComponente.astro';" />
+        <CajaCodigo comando="<MiComponente />" />
+      </div>
+    </div>
+
+    <div class="mt-8">
+      <a href="/" class="text-sm font-bold text-teal-400 hover:underline">← Volver al inicio</a>
+    </div>
+  </div>
+</BaseLayout>

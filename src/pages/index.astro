@@ -1,17 +1,30 @@
 ---
-
+import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout title="Inicio">
+  <div class="my-8 text-center sm:text-left">
+    <h1 class="text-3xl sm:text-4xl font-black text-white mb-2"> Bienvenido al manual de ELI... 🌟</h1>
+    <p class="text-slate-400 text-sm sm:text-base">Esta es la página principal. Dale clic a cualquiera de estos tres bloques de abajo para ver la info de los archivos Markdown.</p>
+  </div>
+  
+  <!-- AQUÍ ESTÁ EL TRUCO: 1 columna en celular, tus 3 columnas originales en PC -->
+  <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-6">
+    
+    <a href="/instalacion" class="p-5 bg-slate-800 rounded-xl border border-slate-700 hover:border-teal-400 block transition">
+      <h2 class="text-lg font-bold text-teal-400 mb-1">💻 1. Linux y Node</h2>
+      <p class="text-xs text-slate-400">Qué comandos meter en la terminal para que esto ande 😮‍💨😮‍💨.</p>
+    </a>
+
+    <a href="/componentes" class="p-5 bg-slate-800 rounded-xl border border-slate-700 hover:border-teal-400 block transition">
+      <h2 class="text-lg font-bold text-teal-400 mb-1">🧩 2. Componentes</h2>
+      <p class="text-xs text-slate-400">Cómo partir tu web en pedacitos para no volverte locoooo 🤪 🤪 🤪 .</p>
+    </a>
+
+    <a href="/tailwind" class="p-5 bg-slate-800 rounded-xl border border-slate-700 hover:border-teal-400 block transition">
+      <h2 class="text-lg font-bold text-teal-400 mb-1">🎨 3. Tailwind CSS</h2>
+      <p class="text-xs text-slate-400">Las clases de diseño que más vas a usar para que quede bonito 🥳🥳.</p>
+    </a>
+
+  </div>
+</BaseLayout>
